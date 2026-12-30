@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/krizad-templates](https://github.com/krizad/krizad-templates) (`templates/fullstack-next-nest`). Please use the new repository for updates and issues.
+
 # Full-Stack Monorepo Template
 
 A production-ready full-stack monorepo boilerplate combining **NestJS** (backend) and **Next.js** (frontend) with shared types via **pnpm workspaces**.
